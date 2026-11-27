@@ -1,0 +1,209 @@
+
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta http-equiv="X-UA-Compatible" content="ie=edge">
+    <title>Blog</title>
+
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700&family=Playfair+Display:wght@600;700&display=swap" rel="stylesheet">
+
+    <style>
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+        }
+
+        body {
+            font-family: 'DM Sans', sans-serif;
+            background: #f4f2ed;
+            color: #263447;
+            line-height: 1.8;
+        }
+
+        /* CABECERA */
+
+        header {
+            background: linear-gradient(135deg, #172d46, #294b67);
+            color: white;
+            text-align: center;
+            padding: 65px 20px;
+            position: relative;
+            overflow: hidden;
+        }
+
+        header::after {
+            content: "";
+            position: absolute;
+            width: 250px;
+            height: 250px;
+            border: 1px solid rgba(255,255,255,0.12);
+            border-radius: 50%;
+            right: 8%;
+            top: -130px;
+        }
+
+        header h1 {
+            font-family: 'Playfair Display', serif;
+            font-size: clamp(2.8rem, 6vw, 4.5rem);
+            letter-spacing: 1px;
+            margin-bottom: 8px;
+        }
+
+        /* CONTENIDO PRINCIPAL */
+
+        section {
+            max-width: 1000px;
+            margin: 65px auto;
+            padding: 0 25px;
+        }
+
+        .post {
+            background: #ffffff;
+            padding: 40px;
+            margin-bottom: 35px;
+            border-radius: 16px;
+            border: 1px solid #e9e6df;
+            box-shadow: 0 8px 30px rgba(29, 45, 63, 0.05);
+            transition: transform 0.3s ease, box-shadow 0.3s ease;
+        }
+
+        .post:hover {
+            transform: translateY(-5px);
+            box-shadow: 0 15px 35px rgba(29, 45, 63, 0.10);
+        }
+
+        .post h3 {
+            font-family: 'Playfair Display', serif;
+            font-size: 1.8rem;
+            color: #1d344c;
+            margin-bottom: 10px;
+            line-height: 1.3;
+        }
+
+        .post small {
+            display: inline-block;
+            color: #a47b51;
+            font-size: 0.85rem;
+            font-weight: 600;
+            margin-bottom: 20px;
+        }
+
+        .post p {
+            color: #596574;
+            font-size: 1rem;
+            text-align: justify;
+            margin-bottom: 25px;
+        }
+
+        /* BOTONES */
+
+        .post a {
+            display: inline-block;
+            text-decoration: none;
+            color: white;
+            background: #294b67;
+            padding: 11px 25px;
+            border-radius: 7px;
+            font-size: 0.9rem;
+            font-weight: 600;
+            transition: all 0.3s ease;
+        }
+
+        .post a:hover {
+            background: #b18457;
+            transform: translateY(-2px);
+        }
+
+        /* PIE DE PÁGINA */
+
+        footer {
+            background: #172d46;
+            color: #dce4eb;
+            text-align: center;
+            padding: 30px 20px;
+            margin-top: 70px;
+            font-size: 0.9rem;
+        }
+
+        /* DISEÑO PARA MÓVILES */
+
+        @media (max-width: 600px) {
+            header {
+                padding: 45px 15px;
+            }
+
+            section {
+                margin: 35px auto;
+                padding: 0 15px;
+            }
+
+            .post {
+                padding: 25px 20px;
+                margin-bottom: 25px;
+            }
+
+            .post h3 {
+                font-size: 1.5rem;
+            }
+
+            .post p {
+                font-size: 0.95rem;
+            }
+        }
+
+    </style>
+</head>
+
+<body>
+
+    <header>
+        <h1>Mi blog</h1>
+    </header>
+
+    <section>
+
+        <article class="post">
+
+            <h3>Mi primera página web</h3>
+
+            <small>Escrito por José Navas Mesa</small>
+
+            <p>En esta publicación presento mi primera página web,
+            realizada durante las seis primeras secciones del
+            curso de HTML para Principiantes.
+            En ella he aprendido a utilizar diferentes etiquetas
+            HTML, crear encabezados, insertar imágenes, añadir
+            enlaces y organizar los contenidos de una página web.</p>
+
+            <a href="file:///home/usuario/Descargas/Mi%20Web(1).html">Leer más</a>
+
+        </article>
+
+
+        <article class="post">
+
+            <h3>Historia de Encinas Reales</h3>
+
+            <small>Escrito por José Navas Mesa</small>
+
+            <p>Encinas Reales es un acogedor municipio español situado al sur de la provincia de Córdoba, en plena comunidad autónoma de Andalucía. Enclavado en las estribaciones de las Sierras Subbéticas y rodeado de un extenso paisaje ondulado de olivares, este pueblo blanco combina la serenidad de la vida rural con una ubicación estratégica junto a la autovía A-45, eje que conecta las ciudades de Córdoba y Málaga.
+            Aunque en parajes como Las Mersillas se han hallado vestigios de época romana, el núcleo urbano actual comenzó a tomar forma entre los siglos XVI y XVII. Su origen se debe a agricultores procedentes de la vecina Lucena que empezaron a agrupar sus cortijos para trabajar las tierras de los duques de Medinaceli. En sus inicios fue conocido como Encinas Ralas, en clara referencia a lo disperso que se encontraba el antiguo encinar de la dehesa, aunque con el paso del tiempo el topónimo evolucionó hasta convertirse en el actual Encinas Reales. Tras siglos dependiendo de la jurisdicción lucentina, la localidad alcanzó su plena autonomía y se constituyó como municipio independiente en el año 1836.</p>
+
+            <a href="file:///home/usuario/Encinas%20Reales.html">Leer más</a>
+
+        </article>
+
+    </section>
+
+    <footer>
+        <p>Mi blog</p>
+    </footer>
+
+</body>
+</html>
+
